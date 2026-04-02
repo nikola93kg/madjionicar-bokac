@@ -1,0 +1,26 @@
+{
+  "name": "Mađioničar Bojan - Profesionalni Mađioničar",
+  "short_name": "Mađioničar Bojan",
+  "description": "Profesionalni mađioničar za dečije rođendane, korporativne proslave i sve vrste događaja",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ff0000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/img/fav/casino-icon-152-89172.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/img/fav/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["entertainment", "lifestyle"],
+  "lang": "sr",
+  "dir": "ltr"
+}

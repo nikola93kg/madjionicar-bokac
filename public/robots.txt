@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or private routes (if any in future)
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://madjionicarbojan.com/sitemap.xml
+
+# Crawl delay (optional, helps with server load)
+Crawl-delay: 1
+
+# Allow all search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Block specific bots if needed (example)
+# User-agent: BadBot
+# Disallow: /
